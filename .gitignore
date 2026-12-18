@@ -1,0 +1,13 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Variable files
+terraform.tfvars
+*.auto.tfvars
+
+*.pem
+*.key
+.DS_Store
